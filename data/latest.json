@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-14T02:15:09+00:00",
+  "generated_utc": "2026-11-14T15:43:19+00:00",
   "source": "Twelve Data API (api.twelvedata.com) via GitHub Actions",
   "schema_version": 1,
   "summary": {
@@ -100,68 +100,68 @@
       "bars_used": 300,
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
-      "price": 754.25,
-      "latest_volume": 105560149,
+      "price": 754.37,
+      "latest_volume": 38391200,
       "moving_averages": {
-        "sma_20": 759.0155,
-        "price_vs_sma_20_pct": -0.63,
-        "sma_50": 764.4254,
-        "price_vs_sma_50_pct": -1.33,
-        "sma_100": 760.2824,
-        "price_vs_sma_100_pct": -0.79,
-        "sma_200": 731.9169,
-        "price_vs_sma_200_pct": 3.05
+        "sma_20": 759.0215,
+        "price_vs_sma_20_pct": -0.61,
+        "sma_50": 764.4278,
+        "price_vs_sma_50_pct": -1.32,
+        "sma_100": 760.2836,
+        "price_vs_sma_100_pct": -0.78,
+        "sma_200": 731.9175,
+        "price_vs_sma_200_pct": 3.07
       },
       "average_volumes": {
-        "avg_volume_5": 54586790,
-        "avg_volume_20": 50266992,
-        "avg_volume_50": 46182401,
-        "avg_volume_100": 45608755
+        "avg_volume_5": 41196520,
+        "avg_volume_20": 46919425,
+        "avg_volume_50": 44843374,
+        "avg_volume_100": 44939242
       },
-      "volume_vs_20week_avg": 2.314,
-      "volume_vs_20day_avg": 2.1,
-      "volume_spike_1_5x": true,
+      "volume_vs_20week_avg": 0.854,
+      "volume_vs_20day_avg": 0.818,
+      "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 165581651,
+        "latest_value": 232533000,
         "direction_20d": {
           "label": "falling",
-          "change": -126130649,
+          "change": -59179300,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -529723849,
+          "change": -462772500,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -613616149,
+          "change": -546664800,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 888991011.22,
+        "latest_value": 868755998.62,
         "direction_20d": {
           "label": "falling",
-          "change": -154740993.06,
+          "change": -174976005.66,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -140538341.75,
+          "change": -160773354.34,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -200846954.25,
+          "change": -221081966.85,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.153919,
+        "value": -0.186464,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -172,7 +172,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 679.89,
-      "latest_volume": 41257813,
+      "latest_volume": 41798500,
       "moving_averages": {
         "sma_20": 695.4485,
         "price_vs_sma_20_pct": -2.24,
@@ -184,55 +184,55 @@
         "price_vs_sma_200_pct": -0.34
       },
       "average_volumes": {
-        "avg_volume_5": 43419983,
-        "avg_volume_20": 49306346,
-        "avg_volume_50": 40702644,
-        "avg_volume_100": 38992007
+        "avg_volume_5": 43528120,
+        "avg_volume_20": 49333380,
+        "avg_volume_50": 40713458,
+        "avg_volume_100": 38997414
       },
-      "volume_vs_20week_avg": 1.058,
-      "volume_vs_20day_avg": 0.837,
+      "volume_vs_20week_avg": 1.072,
+      "volume_vs_20day_avg": 0.847,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 192359387,
+        "latest_value": 191818700,
         "direction_20d": {
           "label": "falling",
-          "change": -116940913,
+          "change": -117481600,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -84223313,
+          "change": -84764000,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -529291613,
+          "change": -529832300,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 865917199.49,
+        "latest_value": 865972090.16,
         "direction_20d": {
           "label": "falling",
-          "change": -199154945.59,
+          "change": -199100054.91,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -70301220.9,
+          "change": -70246330.22,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -142163120.25,
+          "change": -142108229.57,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.201957,
+        "value": -0.20179,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -243,7 +243,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 356.27,
-      "latest_volume": 39099985,
+      "latest_volume": 39985300,
       "moving_averages": {
         "sma_20": 346.1505,
         "price_vs_sma_20_pct": 2.92,
@@ -255,55 +255,55 @@
         "price_vs_sma_200_pct": 18.26
       },
       "average_volumes": {
-        "avg_volume_5": 36787537,
-        "avg_volume_20": 47160954,
-        "avg_volume_50": 43496138,
-        "avg_volume_100": 49005633
+        "avg_volume_5": 36964600,
+        "avg_volume_20": 47205220,
+        "avg_volume_50": 43513844,
+        "avg_volume_100": 49014486
       },
-      "volume_vs_20week_avg": 0.798,
-      "volume_vs_20day_avg": 0.829,
+      "volume_vs_20week_avg": 0.816,
+      "volume_vs_20day_avg": 0.847,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 1312808385,
+        "latest_value": 1313693700,
         "direction_20d": {
           "label": "falling",
-          "change": -189171515,
+          "change": -188286200,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 54596885,
+          "change": 55482200,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 320896685,
+          "change": 321782000,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 741602914.45,
+        "latest_value": 740968000.07,
         "direction_20d": {
           "label": "rising",
-          "change": 11357560.17,
+          "change": 10722645.78,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 47077248.76,
+          "change": 46442334.37,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 376614134.98,
+          "change": 375979220.6,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.012041,
+        "value": 0.011357,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -314,7 +314,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 266.66,
-      "latest_volume": 30818727,
+      "latest_volume": 31076200,
       "moving_averages": {
         "sma_20": 257.3345,
         "price_vs_sma_20_pct": 3.62,
@@ -326,55 +326,55 @@
         "price_vs_sma_200_pct": 9.02
       },
       "average_volumes": {
-        "avg_volume_5": 38751005,
-        "avg_volume_20": 50020996,
-        "avg_volume_50": 40975709,
-        "avg_volume_100": 44252547
+        "avg_volume_5": 38802500,
+        "avg_volume_20": 50033870,
+        "avg_volume_50": 40980858,
+        "avg_volume_100": 44255122
       },
-      "volume_vs_20week_avg": 0.696,
-      "volume_vs_20day_avg": 0.616,
+      "volume_vs_20week_avg": 0.702,
+      "volume_vs_20day_avg": 0.621,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 453737673,
+        "latest_value": 453480200,
         "direction_20d": {
           "label": "rising",
-          "change": 14705673,
+          "change": 14448200,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -164698627,
+          "change": -164956100,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -151493627,
+          "change": -151751100,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -353404418.11,
+        "latest_value": -353934799.73,
         "direction_20d": {
           "label": "falling",
-          "change": -98527835.24,
+          "change": -99058216.86,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -81570273.6,
+          "change": -82100655.22,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -381027702.71,
+          "change": -381558084.34,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.098486,
+        "value": -0.098991,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -385,7 +385,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 523.88,
-      "latest_volume": 25458037,
+      "latest_volume": 26155900,
       "moving_averages": {
         "sma_20": 529.386,
         "price_vs_sma_20_pct": -1.04,
@@ -397,55 +397,55 @@
         "price_vs_sma_200_pct": 18.68
       },
       "average_volumes": {
-        "avg_volume_5": 25091427,
-        "avg_volume_20": 26203227,
-        "avg_volume_50": 23317667,
-        "avg_volume_100": 29873052
+        "avg_volume_5": 25231000,
+        "avg_volume_20": 26238120,
+        "avg_volume_50": 23331624,
+        "avg_volume_100": 29880031
       },
-      "volume_vs_20week_avg": 0.852,
-      "volume_vs_20day_avg": 0.972,
+      "volume_vs_20week_avg": 0.875,
+      "volume_vs_20day_avg": 0.997,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 194289237,
+        "latest_value": 194987100,
         "direction_20d": {
           "label": "falling",
-          "change": -114294663,
+          "change": -113596800,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 45232537,
+          "change": 45930400,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 526611737,
+          "change": 527309600,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 194339039.94,
+        "latest_value": 194755543.85,
         "direction_20d": {
           "label": "rising",
-          "change": 19390397.49,
+          "change": 19806901.4,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 41832137.83,
+          "change": 42248641.74,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 126583307.48,
+          "change": 126999811.39,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.037,
+        "value": 0.037745,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -456,7 +456,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 162.85,
-      "latest_volume": 362490337,
+      "latest_volume": 363819700,
       "moving_averages": {
         "sma_20": 198.6885,
         "price_vs_sma_20_pct": -18.04,
@@ -468,55 +468,55 @@
         "price_vs_sma_200_pct": -20.25
       },
       "average_volumes": {
-        "avg_volume_5": 468281047,
-        "avg_volume_20": 208679242,
-        "avg_volume_50": 148173809,
-        "avg_volume_100": 139896282
+        "avg_volume_5": 468546920,
+        "avg_volume_20": 208745710,
+        "avg_volume_50": 148200396,
+        "avg_volume_100": 139909576
       },
-      "volume_vs_20week_avg": 2.591,
-      "volume_vs_20day_avg": 1.737,
+      "volume_vs_20week_avg": 2.6,
+      "volume_vs_20day_avg": 1.743,
       "volume_spike_1_5x": true,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -672745737,
+        "latest_value": -674075100,
         "direction_20d": {
           "label": "falling",
-          "change": -2228045037,
+          "change": -2229374400,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -1922870237,
+          "change": -1924199600,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -2543357837,
+          "change": -2544687200,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -1408372262.26,
+        "latest_value": -1408680269.14,
         "direction_20d": {
           "label": "falling",
-          "change": -27377866.15,
+          "change": -27685873.03,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -884550602.67,
+          "change": -884858609.55,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -1034342094.32,
+          "change": -1034650101.2,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.00656,
+        "value": -0.006631,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -527,7 +527,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 1222.91,
-      "latest_volume": 415877,
+      "latest_volume": 415900,
       "moving_averages": {
         "sma_20": 1170.443,
         "price_vs_sma_20_pct": 4.48,
@@ -539,8 +539,8 @@
         "price_vs_sma_200_pct": 14.6
       },
       "average_volumes": {
-        "avg_volume_5": 495435,
-        "avg_volume_20": 665454,
+        "avg_volume_5": 495440,
+        "avg_volume_20": 665455,
         "avg_volume_50": 613372,
         "avg_volume_100": 666363
       },
@@ -549,39 +549,39 @@
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 4660877,
+        "latest_value": 4660900,
         "direction_20d": {
           "label": "rising",
-          "change": 3867477,
+          "change": 3867500,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 3364277,
+          "change": 3364300,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 78277,
+          "change": 78300,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -7814075.4,
+        "latest_value": -7814073.01,
         "direction_20d": {
           "label": "falling",
-          "change": -235204.56,
+          "change": -235202.17,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -685815.51,
+          "change": -685813.12,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -8369193.58,
+          "change": -8369191.19,
           "lookback_days": 120
         }
       },
@@ -598,7 +598,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 592.94,
-      "latest_volume": 4760552,
+      "latest_volume": 4765400,
       "moving_averages": {
         "sma_20": 559.0815,
         "price_vs_sma_20_pct": 6.06,
@@ -610,55 +610,55 @@
         "price_vs_sma_200_pct": 18.49
       },
       "average_volumes": {
-        "avg_volume_5": 5283650,
-        "avg_volume_20": 5244738,
-        "avg_volume_50": 4782369,
-        "avg_volume_100": 4565476
+        "avg_volume_5": 5284620,
+        "avg_volume_20": 5244980,
+        "avg_volume_50": 4782466,
+        "avg_volume_100": 4565524
       },
-      "volume_vs_20week_avg": 1.043,
-      "volume_vs_20day_avg": 0.908,
+      "volume_vs_20week_avg": 1.044,
+      "volume_vs_20day_avg": 0.909,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 41912452,
+        "latest_value": 41917300,
         "direction_20d": {
           "label": "rising",
-          "change": 42839552,
+          "change": 42844400,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 95302252,
+          "change": 95307100,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 84358852,
+          "change": 84363700,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -11230967.88,
+        "latest_value": -11230440.1,
         "direction_20d": {
           "label": "rising",
-          "change": 4658318.39,
+          "change": 4658846.18,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 21005549.95,
+          "change": 21006077.73,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 14484775.77,
+          "change": 14485303.55,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.044409,
+        "value": 0.044412,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -669,7 +669,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 534.06,
-      "latest_volume": 48915652,
+      "latest_volume": 49163200,
       "moving_averages": {
         "sma_20": 519.022,
         "price_vs_sma_20_pct": 2.9,
@@ -681,55 +681,55 @@
         "price_vs_sma_200_pct": 26.22
       },
       "average_volumes": {
-        "avg_volume_5": 49724010,
-        "avg_volume_20": 34669243,
-        "avg_volume_50": 26964987,
-        "avg_volume_100": 26078541
+        "avg_volume_5": 49773520,
+        "avg_volume_20": 34681620,
+        "avg_volume_50": 26969938,
+        "avg_volume_100": 26081016
       },
-      "volume_vs_20week_avg": 1.876,
-      "volume_vs_20day_avg": 1.411,
+      "volume_vs_20week_avg": 1.885,
+      "volume_vs_20day_avg": 1.418,
       "volume_spike_1_5x": true,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 1422239148,
+        "latest_value": 1421991600,
         "direction_20d": {
           "label": "rising",
-          "change": 189266348,
+          "change": 189018800,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 304046848,
+          "change": 303799300,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 219074948,
+          "change": 218827400,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 566881358.19,
+        "latest_value": 566761963.14,
         "direction_20d": {
           "label": "falling",
-          "change": -38170739.87,
+          "change": -38290134.92,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 145085050.88,
+          "change": 144965655.83,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 210858955.96,
+          "change": 210739560.9,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.05505,
+        "value": -0.055202,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -740,7 +740,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 59.66,
-      "latest_volume": 101490323,
+      "latest_volume": 102322800,
       "moving_averages": {
         "sma_20": 73.744,
         "price_vs_sma_20_pct": -19.1,
@@ -752,55 +752,55 @@
         "price_vs_sma_200_pct": -31.74
       },
       "average_volumes": {
-        "avg_volume_5": 112719425,
-        "avg_volume_20": 145320246,
-        "avg_volume_50": 122949022,
-        "avg_volume_100": 114873695
+        "avg_volume_5": 112885920,
+        "avg_volume_20": 145361870,
+        "avg_volume_50": 122965672,
+        "avg_volume_100": 114882020
       },
-      "volume_vs_20week_avg": 0.883,
-      "volume_vs_20day_avg": 0.698,
+      "volume_vs_20week_avg": 0.891,
+      "volume_vs_20day_avg": 0.704,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 1976348477,
+        "latest_value": 1975516000,
         "direction_20d": {
           "label": "falling",
-          "change": -656395523,
+          "change": -657228000,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -1027714823,
+          "change": -1028547300,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -2087722323,
+          "change": -2088554800,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 357150832.22,
+        "latest_value": 357401842.65,
         "direction_20d": {
           "label": "falling",
-          "change": -371243850.33,
+          "change": -370992839.9,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -279782348.52,
+          "change": -279531338.09,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -807074565.74,
+          "change": -806823555.31,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.127733,
+        "value": -0.12761,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -811,7 +811,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 407.46,
-      "latest_volume": 3280454,
+      "latest_volume": 3469100,
       "moving_averages": {
         "sma_20": 407.734,
         "price_vs_sma_20_pct": -0.07,
@@ -823,55 +823,55 @@
         "price_vs_sma_200_pct": 11.2
       },
       "average_volumes": {
-        "avg_volume_5": 4133771,
-        "avg_volume_20": 4918238,
-        "avg_volume_50": 5517885,
-        "avg_volume_100": 5244052
+        "avg_volume_5": 4171500,
+        "avg_volume_20": 4927670,
+        "avg_volume_50": 5521658,
+        "avg_volume_100": 5245938
       },
-      "volume_vs_20week_avg": 0.626,
-      "volume_vs_20day_avg": 0.667,
+      "volume_vs_20week_avg": 0.661,
+      "volume_vs_20day_avg": 0.704,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -22243346,
+        "latest_value": -22054700,
         "direction_20d": {
           "label": "rising",
-          "change": 3911154,
+          "change": 4099800,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -15007746,
+          "change": -14819100,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -2365046,
+          "change": -2176400,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -264416.0,
+        "latest_value": -119587.59,
         "direction_20d": {
           "label": "rising",
-          "change": 13346954.0,
+          "change": 13491782.41,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 1009978.81,
+          "change": 1154807.22,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -27823268.76,
+          "change": -27678440.35,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.135688,
+        "value": 0.136898,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -882,7 +882,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 600.2,
-      "latest_volume": 2283534,
+      "latest_volume": 2288600,
       "moving_averages": {
         "sma_20": 645.146,
         "price_vs_sma_20_pct": -6.97,
@@ -894,49 +894,49 @@
         "price_vs_sma_200_pct": -25.67
       },
       "average_volumes": {
-        "avg_volume_5": 3261887,
-        "avg_volume_20": 3826887,
-        "avg_volume_50": 3030067,
-        "avg_volume_100": 3084545
+        "avg_volume_5": 3262900,
+        "avg_volume_20": 3827140,
+        "avg_volume_50": 3030168,
+        "avg_volume_100": 3084596
       },
-      "volume_vs_20week_avg": 0.74,
-      "volume_vs_20day_avg": 0.597,
+      "volume_vs_20week_avg": 0.742,
+      "volume_vs_20day_avg": 0.598,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 29549066,
+        "latest_value": 29544000,
         "direction_20d": {
           "label": "falling",
-          "change": -19371934,
+          "change": -19377000,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -28458834,
+          "change": -28463900,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -37258534,
+          "change": -37263600,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 11259417.44,
+        "latest_value": 11259005.82,
         "direction_20d": {
           "label": "falling",
-          "change": -7055970.76,
+          "change": -7056382.37,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -3393199.79,
+          "change": -3393611.41,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -30727097.45,
+          "change": -30727509.07,
           "lookback_days": 120
         }
       },
@@ -952,68 +952,68 @@
       "bars_used": 300,
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
-      "price": 36.1,
-      "latest_volume": 37288319,
+      "price": 36.12,
+      "latest_volume": 21002800,
       "moving_averages": {
-        "sma_20": 35.447,
-        "price_vs_sma_20_pct": 1.84,
-        "sma_50": 34.289,
-        "price_vs_sma_50_pct": 5.28,
-        "sma_100": 33.9284,
-        "price_vs_sma_100_pct": 6.4,
-        "sma_200": 32.6822,
-        "price_vs_sma_200_pct": 10.46
+        "sma_20": 35.448,
+        "price_vs_sma_20_pct": 1.9,
+        "sma_50": 34.2894,
+        "price_vs_sma_50_pct": 5.34,
+        "sma_100": 33.9286,
+        "price_vs_sma_100_pct": 6.46,
+        "sma_200": 32.6823,
+        "price_vs_sma_200_pct": 10.52
       },
       "average_volumes": {
-        "avg_volume_5": 28012704,
-        "avg_volume_20": 25874846,
-        "avg_volume_50": 24223450,
-        "avg_volume_100": 23189872
+        "avg_volume_5": 24769720,
+        "avg_volume_20": 25064100,
+        "avg_volume_50": 23899152,
+        "avg_volume_100": 23027723
       },
-      "volume_vs_20week_avg": 1.608,
-      "volume_vs_20day_avg": 1.441,
-      "volume_spike_1_5x": true,
+      "volume_vs_20week_avg": 0.912,
+      "volume_vs_20day_avg": 0.838,
+      "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 385822819,
+        "latest_value": 369466700,
         "direction_20d": {
           "label": "rising",
-          "change": 84076319,
+          "change": 67720200,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 90616619,
+          "change": 74260500,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 200500919,
+          "change": 184144800,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 96861812.87,
+        "latest_value": 82851543.07,
         "direction_20d": {
           "label": "rising",
-          "change": 151210497.55,
+          "change": 137200227.75,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 43972884.78,
+          "change": 29962614.98,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -61114740.86,
+          "change": -75125010.66,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.292196,
+        "value": 0.273699,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1024,7 +1024,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 295.77,
-      "latest_volume": 30650390,
+      "latest_volume": 30712800,
       "moving_averages": {
         "sma_20": 303.4165,
         "price_vs_sma_20_pct": -2.52,
@@ -1036,55 +1036,55 @@
         "price_vs_sma_200_pct": -12.62
       },
       "average_volumes": {
-        "avg_volume_5": 31439078,
-        "avg_volume_20": 40788340,
-        "avg_volume_50": 31790482,
-        "avg_volume_100": 30593407
+        "avg_volume_5": 31451560,
+        "avg_volume_20": 40791460,
+        "avg_volume_50": 31791730,
+        "avg_volume_100": 30594031
       },
-      "volume_vs_20week_avg": 1.002,
-      "volume_vs_20day_avg": 0.751,
+      "volume_vs_20week_avg": 1.004,
+      "volume_vs_20day_avg": 0.753,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -122654470,
+        "latest_value": -122716880,
         "direction_20d": {
           "label": "falling",
-          "change": -150628190,
+          "change": -150690600,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -60934190,
+          "change": -60996600,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -429637990,
+          "change": -429700400,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 251645862.5,
+        "latest_value": 251608579.51,
         "direction_20d": {
           "label": "falling",
-          "change": -217656799.78,
+          "change": -217694082.77,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -281282606.75,
+          "change": -281319889.74,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -282170126.72,
+          "change": -282207409.7,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.266813,
+        "value": -0.266838,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1095,7 +1095,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 641.69,
-      "latest_volume": 15088458,
+      "latest_volume": 15127500,
       "moving_averages": {
         "sma_20": 637.0625,
         "price_vs_sma_20_pct": 0.73,
@@ -1107,55 +1107,55 @@
         "price_vs_sma_200_pct": 1.73
       },
       "average_volumes": {
-        "avg_volume_5": 14646552,
-        "avg_volume_20": 23758003,
-        "avg_volume_50": 22390175,
-        "avg_volume_100": 20219106
+        "avg_volume_5": 14654360,
+        "avg_volume_20": 23759955,
+        "avg_volume_50": 22390956,
+        "avg_volume_100": 20219496
       },
-      "volume_vs_20week_avg": 0.746,
-      "volume_vs_20day_avg": 0.635,
+      "volume_vs_20week_avg": 0.748,
+      "volume_vs_20day_avg": 0.637,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -163514942,
+        "latest_value": -163475900,
         "direction_20d": {
           "label": "falling",
-          "change": -135917942,
+          "change": -135878900,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 61078258,
+          "change": 61117300,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -17864842,
+          "change": -17825800,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -272776814.35,
+        "latest_value": -272739485.7,
         "direction_20d": {
           "label": "falling",
-          "change": -142538764.08,
+          "change": -142501435.43,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -161681547.85,
+          "change": -161644219.2,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -230168183.32,
+          "change": -230130854.66,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.299981,
+        "value": -0.299877,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1166,7 +1166,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 778.31,
-      "latest_volume": 27676082,
+      "latest_volume": 27792200,
       "moving_averages": {
         "sma_20": 838.0,
         "price_vs_sma_20_pct": -7.12,
@@ -1178,55 +1178,55 @@
         "price_vs_sma_200_pct": 1.66
       },
       "average_volumes": {
-        "avg_volume_5": 30523916,
-        "avg_volume_20": 30649929,
-        "avg_volume_50": 28235958,
-        "avg_volume_100": 34322018
+        "avg_volume_5": 30547140,
+        "avg_volume_20": 30655735,
+        "avg_volume_50": 28238280,
+        "avg_volume_100": 34323179
       },
-      "volume_vs_20week_avg": 0.806,
-      "volume_vs_20day_avg": 0.903,
+      "volume_vs_20week_avg": 0.81,
+      "volume_vs_20day_avg": 0.907,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 957562314,
+        "latest_value": 957446196,
         "direction_20d": {
           "label": "falling",
-          "change": -53321382,
+          "change": -53437500,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -68797686,
+          "change": -68913804,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -125311786,
+          "change": -125427904,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 677314552.32,
+        "latest_value": 677340314.22,
         "direction_20d": {
           "label": "falling",
-          "change": -88795857.35,
+          "change": -88770095.46,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -12567803.34,
+          "change": -12542041.45,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -5332286.73,
+          "change": -5306524.84,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.144855,
+        "value": -0.144785,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1237,7 +1237,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 390.22,
-      "latest_volume": 32042843,
+      "latest_volume": 32268400,
       "moving_averages": {
         "sma_20": 385.3605,
         "price_vs_sma_20_pct": 1.26,
@@ -1249,55 +1249,55 @@
         "price_vs_sma_200_pct": 1.96
       },
       "average_volumes": {
-        "avg_volume_5": 29888609,
-        "avg_volume_20": 39412607,
-        "avg_volume_50": 37440117,
-        "avg_volume_100": 38503812
+        "avg_volume_5": 29933720,
+        "avg_volume_20": 39423885,
+        "avg_volume_50": 37444628,
+        "avg_volume_100": 38506068
       },
-      "volume_vs_20week_avg": 0.832,
-      "volume_vs_20day_avg": 0.813,
+      "volume_vs_20week_avg": 0.838,
+      "volume_vs_20day_avg": 0.818,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 1138905557,
+        "latest_value": 1138680000,
         "direction_20d": {
           "label": "rising",
-          "change": 42772057,
+          "change": 42546500,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 8894257,
+          "change": 8668700,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -187406943,
+          "change": -187632500,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 198435791.86,
+        "latest_value": 198317433.12,
         "direction_20d": {
           "label": "rising",
-          "change": 72087587.57,
+          "change": 71969228.83,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -24886507.58,
+          "change": -25004866.32,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -84780457.79,
+          "change": -84898816.54,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.091452,
+        "value": 0.091276,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1308,7 +1308,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 167.99,
-      "latest_volume": 15131599,
+      "latest_volume": 15169600,
       "moving_averages": {
         "sma_20": 182.356,
         "price_vs_sma_20_pct": -7.88,
@@ -1320,55 +1320,55 @@
         "price_vs_sma_200_pct": 9.28
       },
       "average_volumes": {
-        "avg_volume_5": 17430920,
-        "avg_volume_20": 24605365,
-        "avg_volume_50": 24171972,
-        "avg_volume_100": 32856691
+        "avg_volume_5": 17438520,
+        "avg_volume_20": 24607265,
+        "avg_volume_50": 24172732,
+        "avg_volume_100": 32857071
       },
-      "volume_vs_20week_avg": 0.461,
-      "volume_vs_20day_avg": 0.615,
+      "volume_vs_20week_avg": 0.462,
+      "volume_vs_20day_avg": 0.616,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 451340001,
+        "latest_value": 451302000,
         "direction_20d": {
           "label": "falling",
-          "change": -204720299,
+          "change": -204758300,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -52841699,
+          "change": -52879700,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 32250201,
+          "change": 32212200,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 698875542.81,
+        "latest_value": 698870243.97,
         "direction_20d": {
           "label": "rising",
-          "change": 39499077.7,
+          "change": 39493778.86,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 131431546.14,
+          "change": 131426247.3,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 301376627.0,
+          "change": 301371328.16,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.080265,
+        "value": 0.080248,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1379,7 +1379,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 486.75,
-      "latest_volume": 12163183,
+      "latest_volume": 12382500,
       "moving_averages": {
         "sma_20": 518.1385,
         "price_vs_sma_20_pct": -6.06,
@@ -1391,55 +1391,55 @@
         "price_vs_sma_200_pct": -7.09
       },
       "average_volumes": {
-        "avg_volume_5": 12564417,
-        "avg_volume_20": 11729389,
-        "avg_volume_50": 9127524,
-        "avg_volume_100": 9644278
+        "avg_volume_5": 12608280,
+        "avg_volume_20": 11740355,
+        "avg_volume_50": 9131910,
+        "avg_volume_100": 9646471
       },
-      "volume_vs_20week_avg": 1.261,
-      "volume_vs_20day_avg": 1.037,
+      "volume_vs_20week_avg": 1.284,
+      "volume_vs_20day_avg": 1.055,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 122062917,
+        "latest_value": 121843600,
         "direction_20d": {
           "label": "falling",
-          "change": -25834583,
+          "change": -26053900,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -57278983,
+          "change": -57498300,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -144469083,
+          "change": -144688400,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 109408505.9,
+        "latest_value": 109407137.64,
         "direction_20d": {
           "label": "falling",
-          "change": -29895762.89,
+          "change": -29897131.14,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -23722871.87,
+          "change": -23724240.13,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -80987194.01,
+          "change": -80988562.27,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.12744,
+        "value": -0.127326,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1450,7 +1450,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 58.82,
-      "latest_volume": 5794656,
+      "latest_volume": 5795600,
       "moving_averages": {
         "sma_20": 57.751,
         "price_vs_sma_20_pct": 1.85,
@@ -1462,55 +1462,55 @@
         "price_vs_sma_200_pct": -4.41
       },
       "average_volumes": {
-        "avg_volume_5": 5065651,
-        "avg_volume_20": 6824488,
-        "avg_volume_50": 8057915,
-        "avg_volume_100": 6694175
+        "avg_volume_5": 5065840,
+        "avg_volume_20": 6824535,
+        "avg_volume_50": 8057934,
+        "avg_volume_100": 6694184
       },
       "volume_vs_20week_avg": 0.866,
       "volume_vs_20day_avg": 0.849,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -37080656,
+        "latest_value": -37081600,
         "direction_20d": {
           "label": "falling",
-          "change": -6775956,
+          "change": -6776900,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -76049556,
+          "change": -76050500,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -127198456,
+          "change": -127199400,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -101628223.17,
+        "latest_value": -101631304.69,
         "direction_20d": {
           "label": "rising",
-          "change": 5046470.19,
+          "change": 5043388.67,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -59802593.17,
+          "change": -59805674.69,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -102615344.04,
+          "change": -102618425.56,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.036973,
+        "value": 0.03695,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1592,7 +1592,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 96.47,
-      "latest_volume": 2333634,
+      "latest_volume": 2333900,
       "moving_averages": {
         "sma_20": 94.4675,
         "price_vs_sma_20_pct": 2.12,
@@ -1604,55 +1604,55 @@
         "price_vs_sma_200_pct": 1.67
       },
       "average_volumes": {
-        "avg_volume_5": 3568707,
-        "avg_volume_20": 4159882,
-        "avg_volume_50": 4366405,
-        "avg_volume_100": 3713958
+        "avg_volume_5": 3568760,
+        "avg_volume_20": 4159895,
+        "avg_volume_50": 4366410,
+        "avg_volume_100": 3713961
       },
       "volume_vs_20week_avg": 0.628,
       "volume_vs_20day_avg": 0.561,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -25102966,
+        "latest_value": -25102700,
         "direction_20d": {
           "label": "rising",
-          "change": 1999434,
+          "change": 1999700,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -59203666,
+          "change": -59203400,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -71224566,
+          "change": -71224300,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -47096534.9,
+        "latest_value": -47150815.85,
         "direction_20d": {
           "label": "rising",
-          "change": 10518878.96,
+          "change": 10464598.0,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -22077808.13,
+          "change": -22132089.08,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -44342239.84,
+          "change": -44396520.8,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.126432,
+        "value": 0.12578,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1662,68 +1662,68 @@
       "bars_used": 300,
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
-      "price": 170.25,
-      "latest_volume": 9259959,
+      "price": 170.28,
+      "latest_volume": 10018700,
       "moving_averages": {
-        "sma_20": 178.6545,
-        "price_vs_sma_20_pct": -4.7,
-        "sma_50": 187.1012,
-        "price_vs_sma_50_pct": -9.01,
-        "sma_100": 184.8271,
-        "price_vs_sma_100_pct": -7.89,
-        "sma_200": 170.8154,
-        "price_vs_sma_200_pct": -0.33
+        "sma_20": 178.656,
+        "price_vs_sma_20_pct": -4.69,
+        "sma_50": 187.1018,
+        "price_vs_sma_50_pct": -8.99,
+        "sma_100": 184.8274,
+        "price_vs_sma_100_pct": -7.87,
+        "sma_200": 170.8156,
+        "price_vs_sma_200_pct": -0.31
       },
       "average_volumes": {
-        "avg_volume_5": 11987072,
-        "avg_volume_20": 12471208,
-        "avg_volume_50": 9659065,
-        "avg_volume_100": 8974427
+        "avg_volume_5": 12143200,
+        "avg_volume_20": 12510240,
+        "avg_volume_50": 9674678,
+        "avg_volume_100": 8982233
       },
-      "volume_vs_20week_avg": 1.032,
-      "volume_vs_20day_avg": 0.743,
+      "volume_vs_20week_avg": 1.115,
+      "volume_vs_20day_avg": 0.801,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 380123941,
+        "latest_value": 379343300,
         "direction_20d": {
           "label": "falling",
-          "change": -28888959,
+          "change": -29669600,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -20665759,
+          "change": -21446400,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -95718859,
+          "change": -96499500,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 180989737.32,
+        "latest_value": 181013441.62,
         "direction_20d": {
           "label": "falling",
-          "change": -37515599.13,
+          "change": -37491894.84,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "falling",
-          "change": -10082636.17,
+          "change": -10058931.88,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 343488.76,
+          "change": 367193.05,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": -0.150409,
+        "value": -0.149845,
         "sign": "negative",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
@@ -1734,7 +1734,7 @@
       "oldest_bar": "2025-09-08",
       "latest_bar": "2026-11-13",
       "price": 44.04,
-      "latest_volume": 14257128,
+      "latest_volume": 14272500,
       "moving_averages": {
         "sma_20": 43.0725,
         "price_vs_sma_20_pct": 2.25,
@@ -1746,55 +1746,55 @@
         "price_vs_sma_200_pct": -0.65
       },
       "average_volumes": {
-        "avg_volume_5": 18402086,
-        "avg_volume_20": 25034141,
-        "avg_volume_50": 28419057,
-        "avg_volume_100": 24137579
+        "avg_volume_5": 18405160,
+        "avg_volume_20": 25034910,
+        "avg_volume_50": 28419364,
+        "avg_volume_100": 24137733
       },
       "volume_vs_20week_avg": 0.591,
       "volume_vs_20day_avg": 0.57,
       "volume_spike_1_5x": false,
       "obv": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": 467902728,
+        "latest_value": 467918100,
         "direction_20d": {
           "label": "rising",
-          "change": 80336028,
+          "change": 80351400,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 116794628,
+          "change": 116810000,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "rising",
-          "change": 18311928,
+          "change": 18327300,
           "lookback_days": 120
         }
       },
       "accumulation_distribution": {
         "note": "cumulative from arbitrary start; level is meaningless, use direction only",
-        "latest_value": -32249653.12,
+        "latest_value": -32239404.89,
         "direction_20d": {
           "label": "rising",
-          "change": 36784477.51,
+          "change": 36794725.74,
           "lookback_days": 20
         },
         "direction_60d": {
           "label": "rising",
-          "change": 118359504.67,
+          "change": 118369752.9,
           "lookback_days": 60
         },
         "direction_120d": {
           "label": "falling",
-          "change": -53259129.52,
+          "change": -53248881.29,
           "lookback_days": 120
         }
       },
       "cmf": {
         "period": 20,
-        "value": 0.073469,
+        "value": 0.073487,
         "sign": "positive",
         "note": "bounded ~-1..+1; comparable across tickers"
       }
