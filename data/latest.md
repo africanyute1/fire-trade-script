@@ -1,6 +1,6 @@
 # Market data snapshot
 
-**Generated:** 2026-12-05T03:34:10+00:00  
+**Generated:** 2026-12-05T17:54:03+00:00  
 **Source:** Twelve Data API via GitHub Actions  
 **Tickers OK:** 24 / 24
 
