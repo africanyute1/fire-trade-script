@@ -11,10 +11,10 @@
   ],
 
   "watchlist": [
-    "GOOGL", "META", "MU", "TSLA", "PLTR", "SMH", "O", "VNQ", "XLK", "XLU"
+    "GOOGL", "META", "MU", "TSLA", "PLTR", "SMH", "O", "VNQ", "XLK", "XLU", "FOX"
   ],
 
-  "watchlist_long": ["O", "VNQ", "XLK", "XLU"],
+  "watchlist_long": ["O", "VNQ", "XLK", "XLU", "FOX"],
 
   "benchmark": "SPY",
 
